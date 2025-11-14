@@ -1,0 +1,29 @@
+{
+  "success": false,
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTests": 4,
+  "testResults": [
+    {
+      "message": null
+    }
+  ],
+  "failed": [
+    {
+      "title": "The <button> tag must exist",
+      "status": "passed"
+    },
+    {
+      "title": "The <div> with \"Hello World\" must be added into the document after the <button> is clicked",
+      "status": "passed"
+    },
+    {
+      "title": "The <div> with yellow background must be added into the document after the <button> is clicked",
+      "status": "passed"
+    },
+    {
+      "title": "The createElement function should have been called once",
+      "status": "passed"
+    }
+  ]
+}

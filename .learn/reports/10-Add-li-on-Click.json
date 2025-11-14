@@ -1,0 +1,25 @@
+{
+  "success": false,
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTests": 3,
+  "testResults": [
+    {
+      "message": null
+    }
+  ],
+  "failed": [
+    {
+      "title": "The <button> tag must exist",
+      "status": "passed"
+    },
+    {
+      "title": "The <li> must be added into the <ul> after <button> is clicked",
+      "status": "passed"
+    },
+    {
+      "title": "The createElement function should have been called once",
+      "status": "passed"
+    }
+  ]
+}

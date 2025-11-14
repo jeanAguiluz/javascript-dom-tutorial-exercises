@@ -1,0 +1,37 @@
+{
+  "success": false,
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTests": 6,
+  "testResults": [
+    {
+      "message": null
+    }
+  ],
+  "failed": [
+    {
+      "title": "The html code should contain a <script> tag",
+      "status": "passed"
+    },
+    {
+      "title": "The js code should contain a new Date() object",
+      "status": "passed"
+    },
+    {
+      "title": "The getFullYear() method should have been called once",
+      "status": "passed"
+    },
+    {
+      "title": "You should use the document.write method",
+      "status": "passed"
+    },
+    {
+      "title": "The document.write method should have been called with myString variable",
+      "status": "passed"
+    },
+    {
+      "title": "The 'myString' variable should have the default value plus the year",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "success": false,
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTests": 7,
+  "testResults": [
+    {
+      "message": null
+    }
+  ],
+  "failed": [
+    {
+      "title": "The createElement function should have been called with option to create the option tag",
+      "status": "passed"
+    },
+    {
+      "title": "The createElement function should have been called seven times",
+      "status": "passed"
+    },
+    {
+      "title": "You should append all the countries you created, to #mySelect element",
+      "status": "passed"
+    },
+    {
+      "title": "You should use the appendChild() method in order to add the elements into the <select> tag",
+      "status": "passed"
+    },
+    {
+      "title": "You should use addEventListener",
+      "status": "passed"
+    },
+    {
+      "title": "You should use an alert when the select value changes",
+      "status": "passed"
+    },
+    {
+      "title": "You should use an alert to print the selected country",
+      "status": "passed"
+    }
+  ]
+}

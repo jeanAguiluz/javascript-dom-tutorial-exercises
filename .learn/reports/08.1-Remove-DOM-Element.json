@@ -1,0 +1,21 @@
+{
+  "success": false,
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTests": 2,
+  "testResults": [
+    {
+      "message": null
+    }
+  ],
+  "failed": [
+    {
+      "title": "Please use the function querySelector to find the #secondElement",
+      "status": "passed"
+    },
+    {
+      "title": "Use the function removeChild and pass the second <li> element to it",
+      "status": "passed"
+    }
+  ]
+}

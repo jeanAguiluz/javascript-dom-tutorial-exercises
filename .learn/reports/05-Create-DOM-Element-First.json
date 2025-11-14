@@ -1,0 +1,29 @@
+{
+  "success": false,
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTests": 4,
+  "testResults": [
+    {
+      "message": null
+    }
+  ],
+  "failed": [
+    {
+      "title": "The new <p> element should contain \"Hello World\"",
+      "status": "passed"
+    },
+    {
+      "title": "The new <p> element should have a \"yellow\" background",
+      "status": "passed"
+    },
+    {
+      "title": "Use the appendChild function to add the <p> into the document.body",
+      "status": "passed"
+    },
+    {
+      "title": "The html code should contain a <script> tag",
+      "status": "passed"
+    }
+  ]
+}

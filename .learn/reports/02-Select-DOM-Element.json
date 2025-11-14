@@ -1,0 +1,25 @@
+{
+  "success": false,
+  "numFailedTestSuites": 1,
+  "numFailedTests": 1,
+  "numPassedTests": 2,
+  "testResults": [
+    {
+      "message": "\u001b[1m\u001b[31m  \u001b[1m● \u001b[22m\u001b[1mThe alert() function should be called passing it the id of the <h1> element\u001b[39m\u001b[22m\n\n    \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\n    Expected: \u001b[32m1\u001b[39m\n    Received: \u001b[31m0\u001b[39m\n\u001b[2m\u001b[22m\n\u001b[2m      26 |\u001b[22m\n\u001b[2m      27 |     //and I expect the alert to be already called.\u001b[22m\n\u001b[2m    > 28 |     expect(alert.mock.calls.length).toBe(1);\u001b[22m\n\u001b[2m         |                                     ^\u001b[22m\n\u001b[2m      29 |     expect(alert).toHaveBeenCalledWith(\"theTitle\");\u001b[22m\n\u001b[2m      30 | });\u001b[22m\n\u001b[2m      31 |\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[2mat Object.toBe (\u001b[22m\u001b[2m\u001b[0m\u001b[36mexercises/02-Select-DOM-Element/tests.js\u001b[39m\u001b[0m\u001b[2m:28:37)\u001b[22m\u001b[2m\u001b[22m\n"
+    }
+  ],
+  "failed": [
+    {
+      "title": "The alert() function should be called passing it the id of the <h1> element",
+      "status": "failed"
+    },
+    {
+      "title": "You should use querySelector (don't use getElementById)",
+      "status": "passed"
+    },
+    {
+      "title": "The html code should contain a <script> tag importing index.js",
+      "status": "passed"
+    }
+  ]
+}

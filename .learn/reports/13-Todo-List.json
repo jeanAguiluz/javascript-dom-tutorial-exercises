@@ -1,0 +1,29 @@
+{
+  "success": false,
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTests": 4,
+  "testResults": [
+    {
+      "message": null
+    }
+  ],
+  "failed": [
+    {
+      "title": "The createElement function should have been called with <li> to create the <li> tag",
+      "status": "passed"
+    },
+    {
+      "title": "You should use addEventListener",
+      "status": "passed"
+    },
+    {
+      "title": "You should append an element to the <ul> when you press enter on the input",
+      "status": "passed"
+    },
+    {
+      "title": "You should remove an element from the <ul> when you click the trash icon",
+      "status": "passed"
+    }
+  ]
+}
